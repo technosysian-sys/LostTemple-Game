@@ -1,0 +1,7 @@
+node_modules/
+dist/
+asset-source/
+*.zip
+*-tree.json
+test-results/
+.playwright/
